@@ -12,3 +12,7 @@
 * [UK 2011 ICT Advice Note - Procurement of Open Source](https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/78962/ICT-Advice-Note-Procurement-of-Open-Source.pdf) (pdf)
 * [Swedish framework agreement for the procurement of open source](https://joinup.ec.europa.eu/sites/default/files/b7/9d/ae/Public_Open_Source_Software_Procurement_Models_The_Next_Generation.pdf) (pdf)
 * [FR “How 17 French ministries joined forces to support free software”](https://joinup.ec.europa.eu/community/osor/case/how-17-french-ministries-joined-forces-support-free-software)
+
+
+
+_Thanks to Gabriel Cossette & Tom Cochran for these links._
