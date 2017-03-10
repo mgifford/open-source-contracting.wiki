@@ -4,6 +4,7 @@
 * [CIO.gov - Federal Source Code Policy](https://sourcecode.cio.gov/)
 * [Code.gov](https://code.gov)
 * [18F - Modular Contracting](https://modularcontracting.18f.gov/)
+* [18F - Open Source Policy](https://github.com/18F/open-source-policy/)
 
 ## Quebec gov. organizations (in French):
 * [Sole source contract](http://www.seao.ca/OpportunityPublication/ConsulterAvis/Recherche?ItemId=78269d25-88e6-48f9-b3ba-e884702c8bd8)
