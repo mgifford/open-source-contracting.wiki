@@ -3,6 +3,7 @@
 * [Code.gov](https://code.gov)
 * [Open Sourcing We The People: Obama Whitehouse](https://obamawhitehouse.archives.gov/blog/2012/08/23/open-sourcing-we-the-people)
 * [TechFAR Hub](https://techfarhub.cio.gov/do-IT/)
+* [18F Modular Contracting](https://modularcontracting.18f.gov/)
 
 ## Quebec gov. organizations (in French):
 * [Sole source contract](http://www.seao.ca/OpportunityPublication/ConsulterAvis/Recherche?ItemId=78269d25-88e6-48f9-b3ba-e884702c8bd8)
