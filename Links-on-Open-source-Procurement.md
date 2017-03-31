@@ -10,9 +10,12 @@
 * [Sole source contract](http://www.seao.ca/OpportunityPublication/ConsulterAvis/Recherche?ItemId=78269d25-88e6-48f9-b3ba-e884702c8bd8)
 * [ERP Professional Service RFP](http://www.seao.ca/OpportunityPublication/ConsulterAvis/Recherche?ItemId=c09f3cb1-8fb7-4df5-86ff-bf24a9fe2071)
 
-## Europe:
-* [EU Guidelines on procuring IT solutions](https://joinup.ec.europa.eu/community/open_standards_ict/topic/guidelines-procuring-it-solutions)
+## UK
+* [Open Source Procurement Toolkit (withdrawn)](https://www.gov.uk/government/publications/open-source-procurement-toolkit)
 * [UK 2011 ICT Advice Note - Procurement of Open Source](https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/78962/ICT-Advice-Note-Procurement-of-Open-Source.pdf) (pdf)
+
+## EU:
+* [EU Guidelines on procuring IT solutions](https://joinup.ec.europa.eu/community/open_standards_ict/topic/guidelines-procuring-it-solutions)
 * [Swedish framework agreement for the procurement of open source](https://joinup.ec.europa.eu/sites/default/files/b7/9d/ae/Public_Open_Source_Software_Procurement_Models_The_Next_Generation.pdf) (pdf)
 * [FR “How 17 French ministries joined forces to support free software”](https://joinup.ec.europa.eu/community/osor/case/how-17-french-ministries-joined-forces-support-free-software)
 
