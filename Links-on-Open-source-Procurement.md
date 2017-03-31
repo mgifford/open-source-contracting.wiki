@@ -13,6 +13,7 @@
 ## UK
 * [Open Source Procurement Toolkit (withdrawn)](https://www.gov.uk/government/publications/open-source-procurement-toolkit)
 * [UK 2011 ICT Advice Note - Procurement of Open Source](https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/78962/ICT-Advice-Note-Procurement-of-Open-Source.pdf) (pdf)
+* [MOJ Digital & Technology: Why we code in the open](https://mojdigital.blog.gov.uk/2017/02/21/why-we-code-in-the-open/)
 
 ## EU:
 * [EU Guidelines on procuring IT solutions](https://joinup.ec.europa.eu/community/open_standards_ict/topic/guidelines-procuring-it-solutions)
