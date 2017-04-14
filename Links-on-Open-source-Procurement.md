@@ -17,7 +17,7 @@
 
 ## EU:
 * [EU Guidelines on procuring IT solutions](https://joinup.ec.europa.eu/community/open_standards_ict/topic/guidelines-procuring-it-solutions)
-* [The Sharing and Reuse Framework for IT Solutions](https://joinup.ec.europa.eu/sites/default/files/sharing_and_reuse_of_it_solutions_framework_final.pdf)
+* [The Sharing and Reuse Framework for IT Solutions](https://joinup.ec.europa.eu/sites/default/files/sharing_and_reuse_of_it_solutions_framework_final.pdf) (pdf)
 * [Swedish framework agreement for the procurement of open source](https://joinup.ec.europa.eu/sites/default/files/b7/9d/ae/Public_Open_Source_Software_Procurement_Models_The_Next_Generation.pdf) (pdf)
 * [FR “How 17 French ministries joined forces to support free software”](https://joinup.ec.europa.eu/community/osor/case/how-17-french-ministries-joined-forces-support-free-software)
 * [STANDARD "SHARING AND RE-USING" CLAUSES FOR CONTRACTS](https://joinup.ec.europa.eu/elibrary/document/standard-sharing-and-re-using-clauses-contracts)
