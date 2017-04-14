@@ -18,10 +18,12 @@
 ## EU:
 * [EU Guidelines on procuring IT solutions](https://joinup.ec.europa.eu/community/open_standards_ict/topic/guidelines-procuring-it-solutions)
 * [The Sharing and Reuse Framework for IT Solutions](https://joinup.ec.europa.eu/sites/default/files/sharing_and_reuse_of_it_solutions_framework_final.pdf) (pdf)
-* [Swedish framework agreement for the procurement of open source](https://joinup.ec.europa.eu/sites/default/files/b7/9d/ae/Public_Open_Source_Software_Procurement_Models_The_Next_Generation.pdf) (pdf)
-* [FR “How 17 French ministries joined forces to support free software”](https://joinup.ec.europa.eu/community/osor/case/how-17-french-ministries-joined-forces-support-free-software)
 * [STANDARD "SHARING AND RE-USING" CLAUSES FOR CONTRACTS](https://joinup.ec.europa.eu/elibrary/document/standard-sharing-and-re-using-clauses-contracts)
 * [Guidelines for Public Procurement of ICT Goods and Services SMART 2011/0044](http://cordis.europa.eu/fp7/ict/ssai/docs/study-action23/d2-finalreport-29feb2012.pdf) (pdf)
+* [Guideline on public procurement of Open Source Software - IDABC Programme](https://joinup.ec.europa.eu/sites/default/files/24/ac/83/OSS-procurement-guideline%20-final.pdf) (pdf)
+* [Swedish framework agreement for the procurement of open source](https://joinup.ec.europa.eu/sites/default/files/b7/9d/ae/Public_Open_Source_Software_Procurement_Models_The_Next_Generation.pdf) (pdf)
+* [FR “How 17 French ministries joined forces to support free software”](https://joinup.ec.europa.eu/community/osor/case/how-17-french-ministries-joined-forces-support-free-software)
+
 
 
 _Thanks to Gabriel Cossette & Tom Cochran for these links._
