@@ -1,5 +1,6 @@
 ## Canada
 * [Auditing tools for Canadian governments' open source code](https://github.com/jpmckinney/open_source_canada/)
+* [New Cdn Gov Repos on Twitter](https://twitter.com/cdngovrepos)
 
 ## USA
 * [Obama Whitehouse - Open Sourcing We The People](https://obamawhitehouse.archives.gov/blog/2012/08/23/open-sourcing-we-the-people)
